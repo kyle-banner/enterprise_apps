@@ -2,7 +2,13 @@
   "config": {
     "title": "Enterprise Application Landscape",
     "subtitle": "Capability Dimension Radar",
-    "dimensions": ["Core", "People", "Process", "Data", "Technology"],
+    "dimensions": [
+      "Core",
+      "People",
+      "Process",
+      "Data",
+      "Technology"
+    ],
     "teams": [
       "Supply Chain",
       "Finance",
@@ -19,91 +25,213 @@
       "id": "app-001",
       "name": "Workday",
       "domain": "workday.com",
-      "team": "Human Resources",
-      "dimension": "People",
       "description": "Core HCM platform for employee lifecycle management, payroll, and benefits administration.",
-      "tags": ["HCM", "Payroll", "Benefits"]
+      "tags": [
+        "HCM",
+        "Payroll",
+        "Benefits"
+      ],
+      "lastSeen": "Q2 2026",
+      "placements": [
+        {
+          "team": "Human Resources",
+          "dimension": "People"
+        },
+        {
+          "team": "Finance",
+          "dimension": "Data"
+        }
+      ]
     },
     {
       "id": "app-002",
       "name": "SAP S/4HANA",
       "domain": "sap.com",
-      "team": "Finance",
-      "dimension": "Core",
       "description": "ERP backbone for financial accounting, controlling, and enterprise reporting.",
-      "tags": ["ERP", "Finance", "Accounting"]
+      "tags": [
+        "ERP",
+        "Finance",
+        "Accounting"
+      ],
+      "lastSeen": "Q2 2026",
+      "placements": [
+        {
+          "team": "Finance",
+          "dimension": "Core"
+        },
+        {
+          "team": "Finance",
+          "dimension": "Data"
+        }
+      ]
     },
     {
       "id": "app-003",
       "name": "Salesforce",
       "domain": "salesforce.com",
-      "team": "Sales & Marketing",
-      "dimension": "Process",
       "description": "CRM platform managing the full sales pipeline, customer data, and campaign automation.",
-      "tags": ["CRM", "Sales", "Marketing"]
+      "tags": [
+        "CRM",
+        "Sales",
+        "Marketing"
+      ],
+      "lastSeen": "Q2 2026",
+      "placements": [
+        {
+          "team": "Sales & Marketing",
+          "dimension": "Process"
+        }
+      ]
     },
     {
       "id": "app-004",
       "name": "Snowflake",
       "domain": "snowflake.com",
-      "team": "Information Technology",
-      "dimension": "Data",
       "description": "Cloud data warehouse powering analytics and data sharing across the enterprise.",
-      "tags": ["Data Warehouse", "Analytics", "Cloud"]
+      "tags": [
+        "Data Warehouse",
+        "Analytics",
+        "Cloud"
+      ],
+      "lastSeen": "Q2 2026",
+      "placements": [
+        {
+          "team": "Information Technology",
+          "dimension": "Data"
+        },
+        {
+          "team": "Finance",
+          "dimension": "Data"
+        }
+      ]
     },
     {
       "id": "app-005",
       "name": "GitHub",
       "domain": "github.com",
-      "team": "Engineering",
-      "dimension": "Technology",
       "description": "Source control and DevSecOps collaboration platform for all engineering teams.",
-      "tags": ["DevOps", "SCM", "CI/CD"]
+      "tags": [
+        "DevOps",
+        "SCM",
+        "CI/CD"
+      ],
+      "lastSeen": "Q2 2026",
+      "placements": [
+        {
+          "team": "Engineering",
+          "dimension": "Technology"
+        },
+        {
+          "team": "Finance",
+          "dimension": "Data"
+        }
+      ]
     },
     {
       "id": "app-006",
       "name": "ServiceNow",
       "domain": "servicenow.com",
-      "team": "Information Technology",
-      "dimension": "Process",
       "description": "ITSM and workflow automation platform for incident, change, and service request management.",
-      "tags": ["ITSM", "Workflow", "Service Desk"]
+      "tags": [
+        "ITSM",
+        "Workflow",
+        "Service Desk"
+      ],
+      "lastSeen": "Q2 2026",
+      "placements": [
+        {
+          "team": "Information Technology",
+          "dimension": "Process"
+        },
+        {
+          "team": "Finance",
+          "dimension": "Data"
+        }
+      ]
     },
     {
       "id": "app-007",
       "name": "Coupa",
       "domain": "coupa.com",
-      "team": "Supply Chain",
-      "dimension": "Process",
       "description": "Business spend management platform for procurement, invoicing, and supplier management.",
-      "tags": ["Procurement", "AP", "BSM"]
+      "tags": [
+        "Procurement",
+        "AP",
+        "BSM"
+      ],
+      "lastSeen": "Q2 2026",
+      "placements": [
+        {
+          "team": "Supply Chain",
+          "dimension": "Process"
+        },
+        {
+          "team": "Finance",
+          "dimension": "Data"
+        }
+      ]
     },
     {
       "id": "app-008",
       "name": "DocuSign",
       "domain": "docusign.com",
-      "team": "Legal & Compliance",
-      "dimension": "Process",
       "description": "eSignature and contract lifecycle management for legal agreements and compliance workflows.",
-      "tags": ["CLM", "eSignature", "Compliance"]
+      "tags": [
+        "CLM",
+        "eSignature",
+        "Compliance"
+      ],
+      "lastSeen": "Q2 2026",
+      "placements": [
+        {
+          "team": "Legal & Compliance",
+          "dimension": "Process"
+        },
+        {
+          "team": "Finance",
+          "dimension": "Data"
+        }
+      ]
     },
     {
       "id": "app-009",
       "name": "Power BI",
       "domain": "powerbi.microsoft.com",
-      "team": "Finance",
-      "dimension": "Data",
-      "description": "Self-service BI and reporting dashboards for financial planning and analysis.",
-      "tags": ["BI", "Analytics", "Reporting"]
+      "description": "Self-service BI and reporting dashboards for financial planning, analysis, and supply chain visibility.",
+      "tags": [
+        "BI",
+        "Analytics",
+        "Reporting"
+      ],
+      "lastSeen": "Q2 2026",
+      "placements": [
+        {
+          "team": "Finance",
+          "dimension": "Data"
+        },
+        {
+          "team": "Supply Chain",
+          "dimension": "Technology"
+        }
+      ]
     },
     {
       "id": "app-010",
       "name": "Azure DevOps",
       "domain": "dev.azure.com",
-      "team": "Engineering",
-      "dimension": "Technology",
       "description": "End-to-end DevOps toolchain for planning, development, testing, and deployment pipelines.",
-      "tags": ["DevOps", "Pipelines", "Agile"]
+      "tags": [
+        "DevOps",
+        "Pipelines",
+        "Agile"
+      ],
+      "lastSeen": "Q2 2026",
+      "placements": [
+        {
+          "team": "Engineering",
+          "dimension": "Technology"
+        }
+      ]
     }
   ]
 }

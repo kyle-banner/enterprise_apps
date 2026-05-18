@@ -1,0 +1,12 @@
+{
+  "name": "enterprise-app-radar",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "merge": "node scripts/merge-forms.js",
+    "serve": "npx serve ."
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

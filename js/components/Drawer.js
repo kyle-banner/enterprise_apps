@@ -5,6 +5,11 @@ function Drawer({ app, onClose }) {
 
   if (!app) return null;
 
+  // app.team / app.dimension are the placement context the icon was clicked from.
+  // app.placements has all placements for this app.
+  const placements   = app.placements || [{ team: app.team, dimension: app.dimension }];
+  const multipleTeams = placements.length > 1;
+
   const url = `https://www.google.com/s2/favicons?domain=${app.domain}&sz=64`;
   const bg  = iconColor(app.name);
 
@@ -33,10 +38,25 @@ function Drawer({ app, onClose }) {
 
         <div className="drawer-body">
           <div>
-            <div className="drawer-section-label">Classification</div>
-            <div style={{ display: 'flex', gap: 6 }}>
-              <span className="badge badge-dim">{app.dimension}</span>
-              <span className="badge badge-team">{app.team}</span>
+            <div className="drawer-section-label">
+              {multipleTeams ? `Placements (${placements.length} teams)` : 'Classification'}
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+              {placements.map((p, i) => {
+                const isCurrent = p.team === app.team && p.dimension === app.dimension;
+                return (
+                  <div key={i} style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+                    <span className="badge badge-team">{p.team}</span>
+                    <span style={{ color: '#334155', fontSize: 10 }}>→</span>
+                    <span className="badge badge-dim">{p.dimension}</span>
+                    {multipleTeams && isCurrent && (
+                      <span style={{ fontSize: 10, color: '#475569', fontFamily: 'DM Mono, monospace' }}>
+                        ← here
+                      </span>
+                    )}
+                  </div>
+                );
+              })}
             </div>
           </div>
 

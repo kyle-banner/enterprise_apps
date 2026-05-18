@@ -1,12 +1,13 @@
 function App() {
-  const [data,     setData]     = React.useState(null);
-  const [selTeams, setSelTeams] = React.useState([]);
-  const [selDims,  setSelDims]  = React.useState([]);
-  const [search,   setSearch]   = React.useState('');
-  const [tooltip,  setTooltip]  = React.useState({ app: null, pos: { x: 0, y: 0 } });
-  const [drawer,   setDrawer]   = React.useState(null);
-  const [showJson, setShowJson] = React.useState(false);
-  const [loadErr,  setLoadErr]  = React.useState('');
+  const [data,         setData]         = React.useState(null);
+  const [selTeams,     setSelTeams]     = React.useState([]);
+  const [selDims,      setSelDims]      = React.useState([]);
+  const [search,       setSearch]       = React.useState('');
+  const [spotlightApp, setSpotlightApp] = React.useState(null);
+  const [tooltip,      setTooltip]      = React.useState({ app: null, pos: { x: 0, y: 0 } });
+  const [drawer,       setDrawer]       = React.useState(null);
+  const [showJson,     setShowJson]     = React.useState(false);
+  const [loadErr,      setLoadErr]      = React.useState('');
 
   React.useEffect(() => {
     fetch('./data.json')
@@ -20,6 +21,7 @@ function App() {
     setSelTeams(d.config.teams);
     setSelDims(d.config.dimensions);
     setSearch('');
+    setSpotlightApp(null);
     setDrawer(null);
   };
 
@@ -67,6 +69,7 @@ function App() {
           value={search} onChange={e => setSearch(e.target.value)} />
         <MultiSelect label="Teams"      options={data.config.teams}      selected={selTeams} onChange={setSelTeams} />
         <MultiSelect label="Dimensions" options={data.config.dimensions} selected={selDims}  onChange={setSelDims}  />
+        <AppSpotlight apps={data.applications} value={spotlightApp} onChange={setSpotlightApp} />
         <button className="btn" onClick={() => setShowJson(true)}>Load JSON</button>
         <div className="toolbar-right">
           <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
@@ -83,6 +86,7 @@ function App() {
           selTeams={selTeams}
           selDims={selDims}
           searchQuery={search}
+          spotlightApp={spotlightApp}
           onHover={onHover}
           onClick={onClickApp}
         />
