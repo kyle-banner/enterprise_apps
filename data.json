@@ -1,0 +1,109 @@
+{
+  "config": {
+    "title": "Enterprise Application Landscape",
+    "subtitle": "Capability Dimension Radar",
+    "dimensions": ["Core", "People", "Process", "Data", "Technology"],
+    "teams": [
+      "Supply Chain",
+      "Finance",
+      "Human Resources",
+      "Information Technology",
+      "Engineering",
+      "Legal & Compliance",
+      "Sales & Marketing",
+      "Operations"
+    ]
+  },
+  "applications": [
+    {
+      "id": "app-001",
+      "name": "Workday",
+      "domain": "workday.com",
+      "team": "Human Resources",
+      "dimension": "People",
+      "description": "Core HCM platform for employee lifecycle management, payroll, and benefits administration.",
+      "tags": ["HCM", "Payroll", "Benefits"]
+    },
+    {
+      "id": "app-002",
+      "name": "SAP S/4HANA",
+      "domain": "sap.com",
+      "team": "Finance",
+      "dimension": "Core",
+      "description": "ERP backbone for financial accounting, controlling, and enterprise reporting.",
+      "tags": ["ERP", "Finance", "Accounting"]
+    },
+    {
+      "id": "app-003",
+      "name": "Salesforce",
+      "domain": "salesforce.com",
+      "team": "Sales & Marketing",
+      "dimension": "Process",
+      "description": "CRM platform managing the full sales pipeline, customer data, and campaign automation.",
+      "tags": ["CRM", "Sales", "Marketing"]
+    },
+    {
+      "id": "app-004",
+      "name": "Snowflake",
+      "domain": "snowflake.com",
+      "team": "Information Technology",
+      "dimension": "Data",
+      "description": "Cloud data warehouse powering analytics and data sharing across the enterprise.",
+      "tags": ["Data Warehouse", "Analytics", "Cloud"]
+    },
+    {
+      "id": "app-005",
+      "name": "GitHub",
+      "domain": "github.com",
+      "team": "Engineering",
+      "dimension": "Technology",
+      "description": "Source control and DevSecOps collaboration platform for all engineering teams.",
+      "tags": ["DevOps", "SCM", "CI/CD"]
+    },
+    {
+      "id": "app-006",
+      "name": "ServiceNow",
+      "domain": "servicenow.com",
+      "team": "Information Technology",
+      "dimension": "Process",
+      "description": "ITSM and workflow automation platform for incident, change, and service request management.",
+      "tags": ["ITSM", "Workflow", "Service Desk"]
+    },
+    {
+      "id": "app-007",
+      "name": "Coupa",
+      "domain": "coupa.com",
+      "team": "Supply Chain",
+      "dimension": "Process",
+      "description": "Business spend management platform for procurement, invoicing, and supplier management.",
+      "tags": ["Procurement", "AP", "BSM"]
+    },
+    {
+      "id": "app-008",
+      "name": "DocuSign",
+      "domain": "docusign.com",
+      "team": "Legal & Compliance",
+      "dimension": "Process",
+      "description": "eSignature and contract lifecycle management for legal agreements and compliance workflows.",
+      "tags": ["CLM", "eSignature", "Compliance"]
+    },
+    {
+      "id": "app-009",
+      "name": "Power BI",
+      "domain": "powerbi.microsoft.com",
+      "team": "Finance",
+      "dimension": "Data",
+      "description": "Self-service BI and reporting dashboards for financial planning and analysis.",
+      "tags": ["BI", "Analytics", "Reporting"]
+    },
+    {
+      "id": "app-010",
+      "name": "Azure DevOps",
+      "domain": "dev.azure.com",
+      "team": "Engineering",
+      "dimension": "Technology",
+      "description": "End-to-end DevOps toolchain for planning, development, testing, and deployment pipelines.",
+      "tags": ["DevOps", "Pipelines", "Agile"]
+    }
+  ]
+}
